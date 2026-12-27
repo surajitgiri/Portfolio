@@ -53,6 +53,7 @@ export function getSkillIconUrl(name) {
     'shadcn ui': 'shadcnui',
     'shadcn': 'shadcnui',
     'rest api': 'postman',
+    'rest apis': 'postman',
     'restful api': 'postman',
     'jwt': 'jsonwebtokens',
     'jwt authentication': 'jsonwebtokens',
